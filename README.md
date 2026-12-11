@@ -36,3 +36,6 @@ ChatGPT/Codex extracted the assessment requirements, discussed stack choices and
 ## AI session records
 
 Before submission, place the complete native export of every assessment-related AI session in prompts/, or add public share links there. This workspace has no native conversation export. The README disclosure is separate from the required transcripts.
+
+### Repeat the browser check
+With ports 3001 and 5199 free, run `npx playwright install chromium` and then `node scripts/browser-smoke.mjs`. The script starts an isolated MongoDB replica set, the API and Vite, runs the HTTP checks, books and cancels in Chromium, and saves fresh screenshots. The MongoDB and browser downloads require internet on the first run. You can point CHROMIUM_EXECUTABLE to an existing Chromium binary.

@@ -20,3 +20,6 @@
 ℹ skipped 0
 ℹ todo 0
 ℹ duration_ms 181.937403
+PASS: auth, roles, unique code, combined search, concurrent booking, ownership, cancellation, inventory, update and delete
+PASS: browser login, dashboard, booking and cancellation
+PASS: Vite production build

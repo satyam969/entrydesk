@@ -10,7 +10,8 @@ export function bookingTotal(
     throw new Error("Choose a positive whole number of tickets");
   if (count > available) throw new Error("Insufficient seats");
   const total = count * pricePaise;
-  if (!Number.isSafeInteger(total)) throw new Error("Booking total exceeds supported range");
+  if (!Number.isSafeInteger(total))
+    throw new Error("Booking total exceeds supported range");
   return total;
 }
 export function canCancel(

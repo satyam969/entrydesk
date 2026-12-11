@@ -21,5 +21,7 @@ test("owner can cancel once before start", () => {
 });
 
 test("reject a total above the safe integer range", () => {
-  assert.throws(() => bookingTotal(100000000, 100000000, 100000000, future, now));
+  assert.throws(() =>
+    bookingTotal(100000000, 100000000, 100000000, future, now),
+  );
 });
