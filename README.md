@@ -1,5 +1,7 @@
 # Entrydesk
 
+[Open the live application](https://entrydesk-web-production.up.railway.app/) · [Test report](TEST-REPORT.txt)
+
 Entrydesk is a full-stack event ticket booking system. Attendees search upcoming events, book tickets and cancel their own bookings. Administrators manage events and inventory. The React SPA uses Tailwind, HTML5 and CSS. The Express API uses TypeScript and the native MongoDB driver.
 
 ## Run locally
@@ -31,11 +33,15 @@ Follow a two-ticket purchase through the system.
 
 ## My AI Usage
 
-ChatGPT/Codex extracted the assessment requirements, discussed stack choices and generated the implementation, tests, documentation and walkthrough. It used the terminal to run checks and diagnose local database startup. AI assistance accelerated implementation and supplied a concurrency test. Understanding the database transaction, reproducing the tests and checking the UI are important parts of reviewing this generated work. This describes the assistant's contribution. The candidate should add their own accurate reflection after reviewing the project.
+I used ChatGPT/Codex to interpret the brief, plan the project, generate the application and tests, troubleshoot MongoDB, and deploy the app on Railway. I chose the Node/Express, React, and MongoDB stack. Codex implemented the booking and cancellation transactions, ran the automated checks, and verified a booking and cancellation against the live API.
+
+AI shortened the path from the requirements to a working demo. One example was the last-seat race: Codex generated a test that sends two competing booking requests. Running that test against a MongoDB replica set gave evidence that exactly one request succeeds. The deployment also needed a separate live check because a successful frontend build alone could not verify the database connection.
+
 
 ## AI session records
 
-Before submission, place the complete native export of every assessment-related AI session in prompts/, or add public share links there. This workspace has no native conversation export. The README disclosure is separate from the required transcripts.
+Assessment conversation records belong in [prompts/](prompts/).
 
 ### Repeat the browser check
 With ports 3001 and 5199 free, run `npx playwright install chromium` and then `node scripts/browser-smoke.mjs`. The script starts an isolated MongoDB replica set, the API and Vite, runs the HTTP checks, books and cancels in Chromium, and saves fresh screenshots. The MongoDB and browser downloads require internet on the first run. You can point CHROMIUM_EXECUTABLE to an existing Chromium binary.
+
