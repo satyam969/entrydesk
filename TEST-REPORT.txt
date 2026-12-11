@@ -1,0 +1,21 @@
+
+> test
+> node --test test/*.test.ts
+
+✔ total snapshots the price in paise (1.027318ms)
+✔ reject ticket quantity number 0 (0.290919ms)
+✔ reject ticket quantity number -1 (0.105126ms)
+✔ reject ticket quantity number 1.5 (0.094087ms)
+✔ reject ticket quantity number 3 (0.07425ms)
+✔ reject ticket quantity number NaN (0.089003ms)
+✔ reject ticket quantity string 2 (0.226973ms)
+✔ reject at start time (0.133656ms)
+✔ owner can cancel once before start (0.344902ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 153.911053
