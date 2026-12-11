@@ -1,2 +1,120 @@
 @import "tailwindcss";
-:root{font-family:"DM Sans",system-ui,sans-serif;color:#202e2c;background:#f4f2ec}header{background:#153e37;color:white;padding:1rem 5vw;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header strong{font: bold 1.7rem Georgia,serif}nav{display:flex;gap:.4rem;flex-wrap:wrap}button{background:#165344;color:white;border-radius:.35rem;padding:.55rem .95rem;cursor:pointer;font-weight:600}button:hover,button[aria-current]{background:#287864}button:disabled{opacity:.5;cursor:default}.light{background:#e2e9e4;color:#24493d}main{max-width:1180px;margin:auto;padding:3rem 5vw}h1,h2{font-family:Georgia,serif;line-height:1.1}h1{font-size:clamp(2.6rem,6vw,4.5rem);margin-bottom:2rem}h2{font-size:2rem;margin:.7rem 0}label{display:grid;gap:.3rem;font-size:.85rem;font-weight:600}input{width:100%;border:1px solid #8da398;background:white;padding:.5rem;border-radius:.3rem}.filters,.panel,article{background:#fffdf9;padding:1.3rem;border:1px solid #d4d9cf;border-radius:.65rem}.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));align-items:end;gap:.7rem;margin-bottom:1.4rem}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:1rem}article{border-top:5px solid #cda94f}small{text-transform:uppercase;letter-spacing:.1em}p{margin:.7rem 0}.action{display:flex;gap:.6rem;align-items:end;margin-top:1rem}.action input{max-width:6rem}[role=status]{background:#e0eade;padding:.7rem}
+:root {
+  font-family: "DM Sans", system-ui, sans-serif;
+  color: #202e2c;
+  background: #f4f2ec;
+}
+header {
+  background: #153e37;
+  color: white;
+  padding: 1rem 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+header strong {
+  font:
+    bold 1.7rem Georgia,
+    serif;
+}
+nav {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+button {
+  background: #165344;
+  color: white;
+  border-radius: 0.35rem;
+  padding: 0.55rem 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover,
+button[aria-current] {
+  background: #287864;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.light {
+  background: #e2e9e4;
+  color: #24493d;
+}
+main {
+  max-width: 1180px;
+  margin: auto;
+  padding: 3rem 5vw;
+}
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.1;
+}
+h1 {
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+  margin-bottom: 2rem;
+}
+h2 {
+  font-size: 2rem;
+  margin: 0.7rem 0;
+}
+label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+input {
+  width: 100%;
+  border: 1px solid #8da398;
+  background: white;
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+}
+.filters,
+.panel,
+article {
+  background: #fffdf9;
+  padding: 1.3rem;
+  border: 1px solid #d4d9cf;
+  border-radius: 0.65rem;
+}
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  align-items: end;
+  gap: 0.7rem;
+  margin-bottom: 1.4rem;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 1rem;
+}
+article {
+  border-top: 5px solid #cda94f;
+}
+small {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+p {
+  margin: 0.7rem 0;
+}
+.action {
+  display: flex;
+  gap: 0.6rem;
+  align-items: end;
+  margin-top: 1rem;
+}
+.action input {
+  max-width: 6rem;
+}
+[role="status"] {
+  background: #e0eade;
+  padding: 0.7rem;
+}
